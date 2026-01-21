@@ -1,4 +1,4 @@
-## Hi, I’m Lebechi Juliet 👋
+## Hi, I’m Ugwu Lebechi Juliet 👋
 
 Data Analyst with proven hands-on experience using Excel, SQL,  Power BI, and Python to clean data, analyze trends, and build insightful dashboards.
 
@@ -24,6 +24,9 @@ I enjoy breaking down raw datasets, asking the right business questions, and tur
   A collection of well-documented SQL scripts covering core SQL concepts.
   [View the Project README](https://github.com/Lebechi550/sql_fundamentals)
 
+- **Medical Appointments No-show**
+  SQL-diven data cleaning and Power BI visualization of 111k appointment records to identify attendance barriers.
+  [View the project README](https://github.com/Lebechi550/medical_appointments)
 ###  Current Focus
 - Building end-to-end analytics projects
 - Mastering advanced Window Functions for complex analytics
